@@ -1,0 +1,11 @@
+inputs/
+results/
+*.so
+__pycache__/
+.rcpp-cache/
+*.csv
+*.bin
+*.npz
+*.npy
+*.pdf
+*.png
